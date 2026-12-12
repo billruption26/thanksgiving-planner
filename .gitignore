@@ -1,0 +1,21 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs & temp files
+*.log
+tmp/
+temp/
+node_modules/
+dist/
+.firebase/
+.firebaserc
+firebase.json
+firebase-config.js
+public/firebase-config.js
